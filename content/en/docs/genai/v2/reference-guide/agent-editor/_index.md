@@ -195,7 +195,7 @@ In the consumed MCP service document, configure the following fields:
 * **Credentials microflow** (optional): Select this when the server requires authentication. The microflow must return a list of `System.HttpHeader` objects. Input parameters are not allowed.
 * **Protocol version**: Select the version used by your server. Typical values are `v2025_03_26` for MCP servers that support streamable HTTP transport and `v2024_11_05` for SSE-type servers.
 
-To validate the configuration, click **List tools** in the **Tools** section of the consumed MCP service document. If the connection succeeds, the list of exposed tools is shown.
+To validate the configuration, click **List tools** in the **Tools** section of the consumed MCP service document. If the connection succeeds, the list of exposed tools is shown. Agents that a Mendix app exposes through a published MCP service are listed in a separate **Agents** table, apart from the other tools. For more information, see [Exposing Agents](/agents/agents-kit-2/reference-guide/agent-editor/experimental-features/#expose-agents).
 
 In the consumed MCP service playground, authentication headers are used only to explore tools from Studio Pro and are not stored. Set up a credentials microflow to pass authentication headers at runtime.
 
